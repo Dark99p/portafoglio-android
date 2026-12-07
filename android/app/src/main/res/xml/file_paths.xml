@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Revisione 3/11: il modello di Capacitor esponeva tutta la memoria esterna (external-path "."); l'app non condivide
+     file, il provider serve solo al codice di Capacitor per le foto: basta la cache privata dell'app. -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="my_cache_images" path="." />
+</paths>

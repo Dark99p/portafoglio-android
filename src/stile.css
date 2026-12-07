@@ -1,0 +1,9 @@
+/* Niente reset di Tailwind: il mockup usa le impostazioni di partenza del browser (altezza delle righe, titoli,
+   pulsanti) più i suoi stili scritti nelle schermate. Così l'app viene identica. */
+/* Inter con larghezza ottica (opsz), come quella di Google Fonts usata dal mockup: stesse lettere, stessi a capo */
+@import "@fontsource-variable/inter/opsz.css";
+@import "./stile/token.css";
+@import "./stile/movimento.css";
+
+html, body, #root { margin: 0; height: 100%; }
+button, input, select { font-family: inherit; }

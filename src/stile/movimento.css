@@ -1,0 +1,31 @@
+/* Animazioni del mockup approvato (v64), con gli stessi tempi e curve. */
+@keyframes sale { from { transform: translateY(40px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes saleTablet { from { transform: translateY(48px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes appare { from { opacity: 0 } to { opacity: 1 } }
+@keyframes allunga { 0% { transform: scaleX(1) } 35% { transform: scaleX(1.35) } 100% { transform: scaleX(1) } }
+@keyframes tendina { from { opacity: 0; transform: translateY(-4px) scale(.98) } to { opacity: 1; transform: none } }
+
+.foglio { animation: sale .28s cubic-bezier(.2,.8,.2,1) }
+.foglio-tablet { animation: saleTablet .3s cubic-bezier(.2,.8,.2,1) }
+.velo { animation: appare .2s ease-out }
+.tendina { animation: tendina .16s cubic-bezier(.2,.8,.2,1); transform-origin: top left }
+.bolla { position: absolute; top: 8px; width: 56px; height: 32px; border-radius: 16px; background: var(--chip); z-index: 0; transition: left .45s cubic-bezier(.34,1.56,.64,1) }
+.bollaV { position: absolute; left: 16px; width: 56px; height: 32px; border-radius: 16px; background: var(--chip); z-index: 0; transition: top .45s cubic-bezier(.34,1.56,.64,1) }
+.bolla.mossa { animation: allunga .45s ease-out }
+
+@media (prefers-reduced-motion: reduce) {
+  .foglio, .foglio-tablet, .velo, .tendina { animation: none }
+  .bolla, .bollaV { transition: none; animation: none !important }
+}
+
+/* Fila di pillole che scorre: niente barra di scorrimento, le pillole non si stringono (dal mockup). */
+.riga { scrollbar-width: none; cursor: grab; user-select: none; }
+.riga::-webkit-scrollbar { display: none; }
+.riga > * { flex-shrink: 0; }
+.nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.voce { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 56px; padding: 0; border: 0; border-top: 1px solid var(--line); background: transparent; color: var(--ink); text-align: left; cursor: pointer; font-family: inherit; }
+a { color: var(--pos); }
+
+/* Tablet (Tablet.dc.html): voce della tendina sotto il dito, sezioni di Altro che non si spezzano. */
+.tendina button:hover { background: var(--chip); }
+.colonne > section { break-inside: avoid; margin-bottom: 16px; }

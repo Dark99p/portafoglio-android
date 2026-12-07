@@ -1,0 +1,45 @@
+/* Colori dell'app Android: copiati dal mockup approvato (v64), prospetto/mockup/project.
+   Non si cambiano qui: il test scripts/token.test.ts li confronta con ogni tavola del mockup. */
+.app {
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --ink2: #475569;
+  --ink3: #5b6474;
+  --line: #e5e7eb;
+  --lineC: #7f8898;
+  --pos: #1c5cab;
+  --neg: #c2410c;
+  --chip: #eef1f6;
+  --chipOn: #0f172a;
+  --chipOnInk: #ffffff;
+  --velo: rgba(15,23,42,.45);
+  --ok: #15803d;
+  --avvisoInk: #9a3412;
+  --prev: #7f8898;
+  --separaGrafico: #d9dee5;
+  font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.app.scuro {
+  --bg: #0d1117;
+  --card: #161b22;
+  --ink: #f1f5f9;
+  --ink2: #c3cad6;
+  --ink3: #9aa4b2;
+  --line: #2a313c;
+  --lineC: #6b7590;
+  --pos: #6da7ec;
+  --neg: #f59e6b;
+  --chip: #222932;
+  --chipOn: #f1f5f9;
+  --chipOnInk: #0d1117;
+  --velo: rgba(0,0,0,.6);
+  --ok: #4ade80;
+  --avvisoInk: #fdba74;
+  --prev: #6b7590;
+  --separaGrafico: #8a94a3;
+}
