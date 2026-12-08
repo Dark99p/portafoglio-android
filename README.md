@@ -82,3 +82,7 @@ This is an **AI-assisted project**. I defined what the app had to do and how it 
 discussed the architecture and security requirements, directed [Claude Code](https://claude.com/claude-code) through
 prompts and tested every screen on real devices, reporting bugs and missing features. The code was written by
 Claude Code under that direction.
+
+## License
+
+[MIT](LICENSE) © 2026 Leonardo Pisana
