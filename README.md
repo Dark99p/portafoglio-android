@@ -7,6 +7,16 @@ The PC does the heavy work (bank sync, categorisation, reports). The phone recei
 through a folder shared with [Syncthing](https://syncthing.net), shows it in a mobile-first UI and sends back the changes
 you make (new categories, rules, corrections). No cloud service ever sees the data.
 
+## Screenshots
+
+Taken in the empty **demo mode** (the same app running in a phone frame on the PC): no personal data.
+
+<p>
+  <img src="docs/screenshots/android-unlock.png" width="250" alt="Unlock with fingerprint">
+  <img src="docs/screenshots/android-home.png" width="250" alt="Overview">
+  <img src="docs/screenshots/android-categories.png" width="250" alt="Categories">
+</p>
+
 ## Features
 
 - Overview, transactions, monthly comparison, categories and rules, account settings
